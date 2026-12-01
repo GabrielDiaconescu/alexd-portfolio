@@ -33,6 +33,15 @@ const nextConfig = {
     globalNotFound: true,
     agentUpgrade: 'security',
   },
+  // Politica de confidențialitate a aplicației StudyNote (sursa: repo-ul StudyNote, Website/studynote/).
+  // Next nu servește singur index.html pentru o cale de folder, iar fără regulă ar ajunge în app/[locale] (404).
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: '/studynote/confidentialitate', destination: '/studynote/confidentialitate/index.html' },
+      ],
+    }
+  },
   async headers() {
     return [
       {
