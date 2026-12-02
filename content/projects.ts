@@ -617,6 +617,214 @@ export const projects: Project[] = [
       },
     },
   },
+  {
+    slug: 'studynote',
+    name: { ro: 'StudyNote', en: 'StudyNote' },
+    ...personal,
+    year: '2026',
+    updated: '2026-12-02',
+    category: { ro: 'Aplicație iPad și iPhone', en: 'iPad and iPhone app' },
+    services: {
+      ro: ['Design de produs', 'Design de interfață', 'Dezvoltare iOS'],
+      en: ['Product design', 'Interface design', 'iOS development'],
+    },
+    tags: ['Swift', 'SwiftUI', 'PencilKit'],
+    summary: {
+      ro: 'Aplicație de notițe de mână pentru studenți: caiete pe materii, scris cu Apple Pencil, PDF-uri adnotate și căutare în scrisul de mână.',
+      en: 'A handwritten-notes app for students: notebooks by subject, Apple Pencil writing, annotated PDFs and search inside handwriting.',
+    },
+    problem: {
+      ro: 'Studenții scriu de mână la curs, dar apoi nu mai găsesc nimic. Scopul: o aplicație calmă, în care scrisul e în centru, iar notițele și cursurile PDF se pot căuta.',
+      en: 'Students write by hand in class, then can’t find anything again. The goal: a calm app with the writing at the centre, where notes and PDF slides are searchable.',
+    },
+    highlights: {
+      ro: [
+        'Scris cu Apple Pencil pe pagini A4, cu salvare automată',
+        'Import PDF, adnotare și export, cu originalul neschimbat',
+        'Căutare în titluri, text PDF și scris de mână, cu OCR pe dispozitiv',
+        'Mod examen: benzi care ascund răspunsurile, pentru repetare',
+      ],
+      en: [
+        'Apple Pencil writing on A4 pages, saved automatically',
+        'PDF import, annotation and export, with the original untouched',
+        'Search across titles, PDF text and handwriting, with on-device OCR',
+        'Exam mode: tapes that hide the answers, for revision',
+      ],
+    },
+    accent: '#6C63FF',
+    cover: {
+      src: '/work/studynote/iphone-editor.png',
+      width: 1179,
+      height: 2556,
+      frame: 'phone',
+      alt: {
+        ro: 'Ecranul editorului pe iPhone (design Figma): o pagină cu liniatură, notițe scrise de mână despre limita unei funcții și un grafic.',
+        en: 'The iPhone editor screen (Figma design): a ruled page with handwritten notes on the limit of a function and a graph.',
+      },
+    },
+    secondary: {
+      src: '/work/studynote/iphone-library.png',
+      width: 1179,
+      height: 2556,
+      frame: 'phone',
+      alt: {
+        ro: 'Biblioteca pe iPhone (design Figma): caiete recente și materii.',
+        en: 'The iPhone library (Figma design): recent notebooks and subjects.',
+      },
+    },
+    links: { live: null, repo: null },
+    caseStudy: {
+      context: {
+        ro: 'Proiect personal, în dezvoltare: o aplicație nativă pentru iPad și iPhone, făcută cap-coadă, de la specificație și design la cod și teste. Imaginile de aici sunt ecranele din designul Figma; aplicația rulează deja pe iPad.',
+        en: 'A personal project, in development: a native iPad and iPhone app built end to end, from specification and design to code and tests. The images here are the Figma design screens; the app already runs on iPad.',
+      },
+      challenge: {
+        ro: 'Scrisul de mână trebuie să fie instant și să nu se piardă niciodată, iar căutarea trebuie să meargă și în română, deși recunoașterea textului de pe iPhone nu are limba română.',
+        en: 'Handwriting has to feel instant and never be lost, and search has to work in Romanian too, even though the iPhone’s text recognition has no Romanian.',
+      },
+      objectives: {
+        ro: ['Scris fluid cu Apple Pencil, cu salvare automată', 'Organizare pe materii și caiete, cu Coș', 'PDF-uri importate, adnotate și exportate', 'Căutare în tot: titluri, text PDF, scris de mână', 'Design propriu, cu temă light și dark'],
+        en: ['Fluid Apple Pencil writing with automatic saving', 'Organisation by subject and notebook, with a Trash', 'PDFs imported, annotated and exported', 'Search everything: titles, PDF text, handwriting', 'Its own design, with light and dark themes'],
+      },
+      role: {
+        ro: ['Specificație și arhitectură', 'Design system și ecrane în Figma (iPad + iPhone)', 'Aplicația în SwiftUI și PencilKit', 'Formatul documentelor și salvarea sigură', 'Căutare și OCR pe dispozitiv', 'Abonament cu StoreKit 2', 'Teste și CI pe Windows și macOS'],
+        en: ['Specification and architecture', 'Design system and screens in Figma (iPad + iPhone)', 'The SwiftUI and PencilKit app', 'Document format and safe saving', 'On-device search and OCR', 'Subscription with StoreKit 2', 'Tests and CI on Windows and macOS'],
+      },
+      direction: {
+        ro: '„Studio de studiu”: calm, editorial, cu pagina și scrisul în centru. Ivory cald, navy și un indigo electric ca accent; în dark mode pagina rămâne ivory, ca hârtia.',
+        en: 'A “study studio”: calm, editorial, with the page and the writing at the centre. Warm ivory, navy and an electric indigo accent; in dark mode the page stays ivory, like paper.',
+      },
+      process: [
+        {
+          title: { ro: 'Specificație', en: 'Specification' },
+          body: {
+            ro: 'Documente pentru produs, editor, sincronizare, căutare și monetizare, înainte de cod. Fiecare etapă are criterii clare de test.',
+            en: 'Documents for the product, editor, sync, search and monetisation, before any code. Each stage has clear test criteria.',
+          },
+        },
+        {
+          title: { ro: 'Design', en: 'Design' },
+          body: {
+            ro: 'Design system în Figma (culori, tipografie, componente) și ecrane pentru iPad și iPhone, în light și dark, legate într-un prototip interactiv.',
+            en: 'A design system in Figma (colour, type, components) and screens for iPad and iPhone, in light and dark, linked into an interactive prototype.',
+          },
+        },
+        {
+          title: { ro: 'Nucleu testat', en: 'Tested core' },
+          body: {
+            ro: 'Regulile aplicației stau într-un pachet Swift separat, scris și testat pe Windows: formatul documentelor, Coșul, căutarea, limitele planului gratuit.',
+            en: 'The app’s rules live in a separate Swift package, written and tested on Windows: the document format, the Trash, search, the free-plan limits.',
+          },
+        },
+        {
+          title: { ro: 'Aplicația', en: 'The app' },
+          body: {
+            ro: 'Interfața în SwiftUI, scrisul în PencilKit, PDF-urile prin PDFKit și OCR-ul prin Vision, toate pe dispozitiv. Testată pe un iPad real.',
+            en: 'The interface in SwiftUI, writing in PencilKit, PDFs through PDFKit and OCR through Vision, all on device. Tested on a real iPad.',
+          },
+        },
+      ],
+      decisions: [
+        {
+          title: { ro: 'Salvarea nu strică niciodată originalul', en: 'Saving never damages the original' },
+          body: {
+            ro: 'Un document se scrie întâi separat și înlocuiește versiunea veche doar dacă scrierea a reușit. Un fișier corupt se păstrează ca backup, nu se șterge.',
+            en: 'A document is written separately first and replaces the old version only if the write succeeded. A corrupt file is kept as a backup, never deleted.',
+          },
+        },
+        {
+          title: { ro: 'Căutare în română fără OCR în română', en: 'Romanian search without Romanian OCR' },
+          body: {
+            ro: 'Recunoașterea textului de pe iPhone nu are română, așa că indexul păstrează și variantele alternative, iar căutarea ignoră diacriticele și acceptă potriviri aproximative doar pentru scrisul de mână.',
+            en: 'The iPhone’s text recognition has no Romanian, so the index also keeps alternative readings, and search ignores diacritics and accepts fuzzy matches only for handwriting.',
+          },
+        },
+        {
+          title: { ro: 'PDF-ul original rămâne neatins', en: 'The original PDF stays untouched' },
+          body: {
+            ro: 'Cerneala stă într-un strat separat peste pagini. Exportul combină cele două doar în fișierul nou.',
+            en: 'Ink lives in a separate layer over the pages. Export combines the two only in the new file.',
+          },
+        },
+        {
+          title: { ro: 'Plan gratuit care nu blochează notițele', en: 'A free plan that never locks your notes' },
+          body: {
+            ro: 'Planul gratuit are 3 caiete sau PDF-uri active. Limita se aplică doar la crearea unui document nou: ce ai deja se deschide și se editează mereu.',
+            en: 'The free plan allows 3 active notebooks or PDFs. The limit applies only when creating something new: what you already have always opens and stays editable.',
+          },
+        },
+      ],
+      gallery: [
+        {
+          src: '/work/studynote/ipad-editor.png',
+          width: 2388,
+          height: 1668,
+          frame: 'tablet',
+          alt: { ro: 'Editorul pe iPad (design Figma), cu miniaturile paginilor și bara de instrumente.', en: 'The iPad editor (Figma design), with page thumbnails and the toolbar.' },
+          caption: { ro: 'Editorul pe iPad: pagina în centru, instrumentele sus.', en: 'The iPad editor: the page in the centre, tools on top.' },
+        },
+        {
+          src: '/work/studynote/ipad-pdf.png',
+          width: 2388,
+          height: 1668,
+          frame: 'tablet',
+          alt: { ro: 'Un curs PDF adnotat cu cerneală pe iPad (design Figma).', en: 'A PDF lecture annotated with ink on iPad (Figma design).' },
+          caption: { ro: 'PDF adnotat: cerneala peste pagina originală.', en: 'Annotated PDF: ink over the original page.' },
+        },
+        {
+          src: '/work/studynote/ipad-exam.png',
+          width: 2388,
+          height: 1668,
+          frame: 'tablet',
+          alt: { ro: 'Modul examen pe iPad (design Figma): benzi care ascund părți din notițe.', en: 'Exam mode on iPad (Figma design): tapes hiding parts of the notes.' },
+          caption: { ro: 'Mod examen: atingi banda ca să vezi răspunsul.', en: 'Exam mode: tap a tape to reveal the answer.' },
+        },
+        {
+          src: '/work/studynote/ipad-library-dark.png',
+          width: 2388,
+          height: 1668,
+          frame: 'tablet',
+          alt: { ro: 'Biblioteca pe iPad în tema întunecată (design Figma).', en: 'The iPad library in the dark theme (Figma design).' },
+          caption: { ro: 'Biblioteca, în dark mode.', en: 'The library, in dark mode.' },
+        },
+        {
+          src: '/work/studynote/iphone-search.png',
+          width: 1179,
+          height: 2556,
+          frame: 'phone',
+          alt: { ro: 'Căutarea pe iPhone (design Figma), cu rezultate din titluri, PDF și scris de mână.', en: 'Search on iPhone (Figma design), with results from titles, PDFs and handwriting.' },
+          caption: { ro: 'Căutare și în scrisul de mână.', en: 'Search inside handwriting too.' },
+        },
+        {
+          src: '/work/studynote/iphone-library.png',
+          width: 1179,
+          height: 2556,
+          frame: 'phone',
+          alt: { ro: 'Biblioteca pe iPhone (design Figma).', en: 'The library on iPhone (Figma design).' },
+          caption: { ro: 'Pe iPhone: bară de file și liste grupate.', en: 'On iPhone: a tab bar and grouped lists.' },
+        },
+      ],
+      stack: ['Swift', 'SwiftUI', 'PencilKit', 'PDFKit', 'Vision (OCR)', 'StoreKit 2', 'Swift Package Manager', 'XCTest', 'GitHub Actions', 'Figma'],
+      outcomes: {
+        ro: [
+          '174 de teste automate pentru nucleul aplicației, rulate la fiecare modificare pe Windows și macOS',
+          'Fiecare modificare compilează aplicația iOS în CI înainte să intre în cod',
+          'OCR și căutare pe dispozitiv: notițele nu pleacă pe niciun server',
+          'Design complet în Figma pentru iPad și iPhone, în light și dark, cu prototip interactiv',
+        ],
+        en: [
+          '174 automated tests for the app’s core, run on every change on Windows and macOS',
+          'Every change builds the iOS app in CI before it is merged',
+          'On-device OCR and search: notes never leave the device',
+          'A complete Figma design for iPad and iPhone, in light and dark, with an interactive prototype',
+        ],
+      },
+      outcomesNote: {
+        ro: 'Aplicația e în dezvoltare și nu e încă în App Store. Imaginile sunt ecranele din design; capturile din aplicație vin la lansare.',
+        en: 'The app is in development and not yet on the App Store. The images are the design screens; app screenshots will follow at launch.',
+      },
+    },
+  },
 ]
 
 export function getProject(slug: string) {

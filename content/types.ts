@@ -8,8 +8,8 @@ export type Img = {
 }
 
 export type Shot = Img & {
-  /** Cum se afișează: într-o ramă de browser, de telefon, sau liber (fotografie). */
-  frame: 'browser' | 'phone' | 'none'
+  /** Cum se afișează: într-o ramă de browser, de telefon, de tabletă (iPad, pe orizontală) sau liber (fotografie). */
+  frame: 'browser' | 'phone' | 'tablet' | 'none'
   caption?: Localized
 }
 

@@ -58,5 +58,15 @@ export function Shot({ shot, locale, sizes, className = '', imageClassName = '',
     )
   }
 
+  if (shot.frame === 'tablet') {
+    return (
+      <div
+        className={`rounded-[clamp(1rem,2.4vw,2rem)] border border-line-strong bg-[#050505] p-[1.8%] shadow-[0_40px_80px_-30px_rgb(0_0_0/0.8)] ${className}`}
+      >
+        <div className="overflow-hidden rounded-[clamp(0.6rem,1.6vw,1.4rem)]">{image}</div>
+      </div>
+    )
+  }
+
   return <div className={`overflow-hidden ${className}`}>{image}</div>
 }
