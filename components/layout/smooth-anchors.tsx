@@ -27,7 +27,9 @@ export function SmoothAnchors() {
       const fromMenu = link.closest('[role="dialog"]') !== null
       if (fromMenu) document.documentElement.style.overflow = ''
       const lenis = reduce ? null : getLenis()
-      if (lenis) lenis.scrollTo(target, { duration: 1.2, immediate: fromMenu })
+      // force: Lenis e încă oprit (smooth-scroll.tsx îl repornește din MutationObserver, adică după acest handler),
+      // iar fără force ignoră scrollTo: din meniul mobil linkurile nu mai duceau nicăieri.
+      if (lenis) lenis.scrollTo(target, { duration: 1.2, immediate: fromMenu, force: fromMenu })
       else target.scrollIntoView({ behavior: reduce || fromMenu ? 'auto' : 'smooth', block: 'start' })
       history.pushState(null, '', url.hash)
       if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1')
